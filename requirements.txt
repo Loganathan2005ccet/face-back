@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+mysql-connector-python
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+face_recognition
+opencv-python
+numpy
+openpyxl
+pillow
+pydantic
+python-dotenv
